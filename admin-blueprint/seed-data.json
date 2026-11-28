@@ -615,7 +615,7 @@
       "layout_image_path": "assets/storix-phatthanakan32-1/site-layout.jpeg",
       "min_price_monthly": 42000,
       "min_area_sqm": 106,
-      "last_status_date": "2026-11-20",
+      "last_status_date": "2026-11-28",
       "features": [
         {
           "icon_label": "WH",
@@ -683,7 +683,7 @@
           "depth_m": 14,
           "area_sqm": 106,
           "price_monthly": 48000,
-          "status": "reserved",
+          "status": "available",
           "display_order": 3,
           "note": "?????????????"
         },
@@ -975,10 +975,10 @@
           "note": "?????????????"
         }
       ],
-      "available_units": 2,
-      "reserved_units": 21,
-      "updated_at_label": "20 พ.ย. 2026",
-      "updated_order": 36
+      "available_units": 3,
+      "reserved_units": 20,
+      "updated_at_label": "28 พ.ย. 2026",
+      "updated_order": 37
     }
   ]
 }
