@@ -726,7 +726,7 @@
           "depth_m": 14,
           "area_sqm": 106,
           "price_monthly": 48000,
-          "status": "available",
+          "status": "reserved",
           "display_order": 6,
           "note": "?????????????"
         },
@@ -975,8 +975,8 @@
           "note": "?????????????"
         }
       ],
-      "available_units": 2,
-      "reserved_units": 21,
+      "available_units": 1,
+      "reserved_units": 22,
       "updated_at_label": "4 ธ.ค. 2026",
       "updated_order": 38
     }
